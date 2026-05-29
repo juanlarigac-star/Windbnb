@@ -18,6 +18,22 @@ Este módulo permite a los usuarios registrarse en la plataforma Windbnb e inici
 - **Cierre de sesión:** Eliminación del token del almacenamiento local.
 - **Peticiones autenticadas:** Envío automático del token en los headers de las peticiones `fetch`.
 
+## 👥 Equipo de Desarrollo y Roles
+
+El proyecto se gestiona de forma colaborativa mediante un tablero ágil en GitHub. A continuación, se detallan los integrantes del equipo encargados del desarrollo, revisión y administración del repositorio:
+
+| Colaborador | Usuario de GitHub | Rol en el Proyecto | Permisos |
+| :--- | :--- | :--- | :--- |
+| **Juan** | [@juanlarigac-star](https://github.com/juanlarigac-star) | Administrador / Project Manager | `Admin` |
+| **Elder Vega** | [@eldervegaortiz](https://github.com/eldervegaortiz) | Desarrollador (Backend/Frontend) | `Write` |
+| **Esteban** | [@esteban141312-ship-it](https://github.com/esteban141312-ship-it) | Desarrollador (Backend/Frontend) | `Write` |
+| **Rey Sebastian** | [@reysebastian09diaz-netizen](https://github.com/reysebastian09diaz-netizen) | Desarrollador (Backend/Frontend) | `Write` |
+
+### 🛠️ Gestión de Permisos
+
+* **Admin:** Control total sobre la configuración del repositorio, gestión de ramas protegidas y asignación de accesos al equipo.
+* **Write (Escritura):** Capacidad activa para crear ramas (`branches`), subir cambios (`push`), abrir y cerrar `issues`, y gestionar Pull Requests.
+
 ### 🛠️ Tecnologías Utilizadas
 
 | Tecnología | Propósito |
