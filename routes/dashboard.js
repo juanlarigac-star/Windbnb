@@ -1,23 +1,12 @@
 const express = require("express");
 const router = express.Router();
 
-const validateJWT = require("../middlewares/validate-jwt");
+const {
+  register,
+  login
+} = require("../controllers/authController");
 
-router.get(
-  "/dashboard",
-  validateJWT,
-  (req, res) => {
-
-    res.json({
-      ok: true,
-      message: "Bienvenido al Dashboard",
-      user: {
-        uid: req.uid,
-        email: req.email
-      }
-    });
-
-  }
-);
+router.post("/register", register);
+router.post("/login", login);
 
 module.exports = router;
